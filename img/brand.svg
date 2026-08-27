@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hangar Match">
+  <rect width="64" height="64" rx="6" fill="#c4a35a"/>
+  <path d="M8 42 L32 16 L56 42 V56 H8 Z" fill="none" stroke="#0c1520" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M22 56 V38 H42 V56" fill="none" stroke="#0c1520" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M30 56 V48 H34 V56" fill="#0c1520"/>
+  <path d="M18 34 h28" stroke="#0c1520" stroke-width="1.4" opacity="0.45"/>
+</svg>

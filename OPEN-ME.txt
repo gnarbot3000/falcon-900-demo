@@ -1,0 +1,17 @@
+HANGAR MATCH · FALCON 900
+Local comparison board. No install. No internet needed after download.
+
+1. Unzip this file first.
+   Mac: double-click the zip
+   Windows: right-click → Extract All
+   Do not open pages from inside the zip. Extract first.
+
+2. Open the falcon-900-demo folder.
+
+3. Double-click index.html
+   It opens in your web browser. Click a plane for photos and specs.
+
+If the page looks unstyled, you opened index.html from inside the zip.
+Close it, extract the whole folder, then double-click index.html again.
+
+This is a private demo. Listing photos and specs came from public dealer pages (August 2026). Not an offer to buy or sell.
